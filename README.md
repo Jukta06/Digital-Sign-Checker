@@ -1,4 +1,4 @@
-# Digital Signature Verification
+# Digital Sign Checker
 
 A Java desktop application for generating and verifying digital signatures using RSA and SHA-256 with Swing GUI and JSON-based storage.
 
